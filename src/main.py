@@ -1,7 +1,6 @@
 import sys
 import os
 
-# This adds the 'src' directory to the path automatically so you don't have to set it in the terminal
 sys.path.append(os.path.join(os.path.dirname(__file__), '.'))
 
 from scraper.crawler import run_crawler
@@ -9,7 +8,7 @@ from scraper.exporters import export_data
 
 def main():
     target_url = "https://webscraper.io/test-sites/e-commerce/static"
-    print("--- Scraper Starting ---") # If you don't see this, the function isn't running
+    print("--- Scraper Starting ---") 
     
     products = run_crawler(target_url)
     
@@ -21,6 +20,5 @@ def main():
     
     print("--- Scraper Finished ---")
 
-# CRITICAL: This is the trigger that actually runs the code
 if __name__ == "__main__":
     main()
