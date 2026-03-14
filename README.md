@@ -7,6 +7,11 @@ The project was initialized using uv init to create the standard structure.
 ## Install Dependencies:
 Required libraries were added using:
 uv add requests beautifulsoup4
+## Running the Project
+To execute the full scraping and data export pipeline, run:
+```bash
+uv run python src/main.py
+```
 ## Branch Workflow
 [cite_start]In compliance with the project rules, a strict branching strategy was followed to avoid working directly on `main`[cite: 30, 31, 45]:
 * [cite_start]**main**: The stable production branch[cite: 32].
